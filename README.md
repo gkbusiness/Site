@@ -1,43 +1,41 @@
 # BusinessOS Website
 
-A mobile-first public marketing website starter built with React, TypeScript, Vite and CSS.
+A redesigned public-facing BusinessOS website built with React, TypeScript and Vite.
+
+## Source of truth
+Product scope, feature descriptions and implementation boundaries are based on the [BusinessOS repository](https://github.com/gkbusiness/BusinessOS). The visual direction uses only the open-source [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and the BusinessOS design-system record generated from that skill.
+
+## UI system
+- Minimalism & Swiss Style with restrained Bento grouping.
+- Trust navy, accessible blue, neutral slate and semantic status colours.
+- Space Grotesk headings and DM Sans body/control typography.
+- Horizontal desktop navigation and responsive mobile navigation.
+- Keyboard focus, touch-friendly controls and reduced-motion support.
 
 ## Included
-- BusinessOS public homepage
-- Platform, features, AI products, Experience Center, pricing, about, FAQ and contact sections
-- Responsive mobile navigation
-- Illustrative dashboard and template previews
-- GitHub Actions workflow for GitHub Pages
+- BusinessOS platform overview and 15 connected modules.
+- Searchable directory of 43 business categories.
+- Local concept configurator with 6 visual systems, 5 layouts and 10 page architectures.
+- 50-item website capability expansion library.
+- 12 Special Features collections.
+- 26 Experience Lab planning tools.
+- AI experience overview, customer journey, trust/security notes, scope guidance and FAQs.
+- Hindi/English switch for key navigation and hero content.
 
 ## Run locally
 ```bash
 npm install
 npm run dev
-```
-
-## Build
-```bash
 npm run build
-npm run preview
 ```
 
-## GitHub Pages
-This project is configured for the repository name `digital-agency-business-os`.
+## Deployment
+Vite base path is configured for the `Site` repository (`/Site/`). Enable GitHub Pages with GitHub Actions and verify the deployed route.
 
-1. Upload the project files to the root of that GitHub repository.
-2. Push to the `main` branch.
-3. Open repository **Settings → Pages**.
-4. Under **Build and deployment**, choose **GitHub Actions**.
-5. Open the **Actions** tab and wait for the deployment workflow to finish.
-6. Your site will be available at:
-   `https://YOUR-GITHUB-USERNAME.github.io/digital-agency-business-os/`
-
-If you use a different repository name, update the `base` value in `vite.config.ts` to `'/YOUR-REPOSITORY-NAME/'`.
-
-## Important notes
-- This is the public marketing website starter, not the complete BusinessOS application.
-- Dashboard content is illustrative only. No authentication, database, payments, CRM records or AI APIs are connected.
-- Pricing is informational/planned; no payment collection is implemented.
-- Replace `hello@businessos.example` with your real contact email before publishing.
-- The font stylesheet currently loads DM Sans and Manrope from Google Fonts. System fallbacks are included.
-- Before merging into an existing project, back up the repository and compare files. Do not overwrite existing working application files blindly.
+## Product boundaries
+- Design combinations are selectable concept directions, not individually completed production websites.
+- Experience Lab tools are browser-side planning demonstrations, not live AI or connected integrations.
+- Dashboard visuals are illustrative and do not represent live customer, revenue or operational data.
+- Customer request tracking and workspace actions depend on a separately hosted BusinessOS API/database.
+- The payment adapter in the source project remains disabled until hosted API and responsible merchant configuration are completed.
+- Production gates include default-deny permissions, row-level security, cross-tenant tests, email verification, MFA, backup/restore, monitoring and independent security review.
